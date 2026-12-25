@@ -24,7 +24,9 @@ LaptopWave is backed by Shan Electronics in Madina Market, Bhakkar, Punjab. Exac
 
 ## Capabilities and Constraints
 
-The catalog can be searched, filtered, and sorted. Buyers can inspect specifications, request a video, order a single model, or send a cart through WhatsApp. The storefront uses only the six supplied studio images. Live inventory, exact-unit condition, and courier payment terms require shop confirmation.
+Buyers can search, filter and sort the catalog, save favorites, compare up to three laptops, request an exact-unit video and submit a cart through quick checkout. Quick checkout creates an order before handing off to WhatsApp. The storefront uses the ten approved studio images and labels demo inventory when live tables are unavailable. Exact-unit condition and courier payment terms require shop confirmation.
+
+Staff use the password-protected admin area to manage listings, promotions and checkout orders. Direct WhatsApp chats are handled by Shan Electronics.
 
 ## Brand Commitments
 

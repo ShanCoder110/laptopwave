@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BadgeCheck, MapPin, PackageCheck, Phone, Plug, Plus, ShieldCheck, Video } from "lucide-react";
 import { phone, phoneLink, whatsapp } from "../lib/catalog";
 import { ChatLink, WhatsAppIcon, Wordmark } from "./identity";
@@ -31,7 +32,11 @@ const faqs = [
   },
 ];
 
-const socials = ["Facebook", "Instagram", "X", "LinkedIn", "TikTok"];
+const socials = [
+  ["Facebook", "https://www.facebook.com/laptopwavepk"],
+  ["Instagram", "https://www.instagram.com/laptopwavepk/"],
+  ["TikTok", "https://www.tiktok.com/@laptopwavepk"],
+];
 
 export function BuyerGuide() {
   return (
@@ -43,9 +48,9 @@ export function BuyerGuide() {
             <p>From our shop in Bhakkar to your door.</p>
           </div>
           <ol className="steps">
-            {steps.map(({ title, text, icon: Icon }, index) => (
+            {steps.map(({ title, text, icon: Icon }) => (
               <li key={title}>
-                <div className="step-marker"><span>0{index + 1}</span><Icon size={23} strokeWidth={1.6} /></div>
+                <div className="step-marker"><Icon size={23} strokeWidth={1.6} /></div>
                 <h3>{title}</h3>
                 <p>{text}</p>
               </li>
@@ -117,11 +122,11 @@ export function Footer() {
         </div>
         <div className="footer-social">
           <h2>@laptopwavepk</h2>
-          <ul aria-label="Social platforms">{socials.map((label) => <li key={label}>{label}</li>)}</ul>
+          <ul aria-label="Social platforms">{socials.map(([label, href]) => <li key={label}><a href={href} target="_blank" rel="noreferrer">{label}</a></li>)}</ul>
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>© LaptopWave · laptopwave.pk</span>
+        <span>© LaptopWave · laptopwave.pk</span><Link href="/admin">Admin</Link>
         <a className="text-link" href="#top">Back to top <ArrowRight size={15} className="-rotate-90" /></a>
       </div>
     </footer>

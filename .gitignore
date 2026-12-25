@@ -4,3 +4,4 @@
 /.impeccable/review
 *.tsbuildinfo
 .env*
+!.env.example

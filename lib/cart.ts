@@ -1,7 +1,4 @@
-import { laptops, pkr, whatsapp } from "./catalog";
-
-const laptopsById = new Map(laptops.map((laptop) => [laptop.id, laptop]));
-type Cart = Record<string, number>;
+import { type Laptop, type OrderItem, pkr, whatsapp } from "./catalog";
 
 const storageKey = "laptopwave-cart-v1";
 const cartEvent = "laptopwave:cart";
@@ -12,7 +9,6 @@ export function subscribeCart(callback: () => void) {
   function onStorage(event: StorageEvent) {
     if (event.key === storageKey || event.key === null) callback();
   }
-
   window.addEventListener(cartEvent, callback);
   window.addEventListener("storage", onStorage);
   return () => {
@@ -32,26 +28,19 @@ export function readCart() {
 
 export const readServerCart = () => emptySnapshot;
 
-export function parseCart(snapshot: string): Cart {
+function parseCart(snapshot: string): Record<string, number> {
   try {
     const value: unknown = JSON.parse(snapshot);
     if (typeof value !== "object" || value === null || Array.isArray(value)) return {};
-    return Object.fromEntries(
-      Object.entries(value).filter(([id, quantity]) =>
-        laptopsById.has(id) && Number.isSafeInteger(quantity) && quantity > 0 && quantity <= 99,
-      ),
-    );
+    return Object.fromEntries(Object.entries(value).filter(([, quantity]) =>
+      Number.isSafeInteger(quantity) && quantity > 0 && quantity <= 99,
+    ));
   } catch {
     return {};
   }
 }
 
-export function changeQuantity(id: string, change: number | "remove") {
-  const cart = parseCart(readCart());
-  const quantity = change === "remove" ? 0 : Math.min(99, (cart[id] ?? 0) + change);
-  if (quantity > 0) cart[id] = quantity;
-  else delete cart[id];
-
+function writeCart(cart: Record<string, number>) {
   const snapshot = JSON.stringify(cart);
   try {
     window.localStorage.setItem(storageKey, snapshot);
@@ -62,23 +51,44 @@ export function changeQuantity(id: string, change: number | "remove") {
   window.dispatchEvent(new Event(cartEvent));
 }
 
-export function cartItems(cart: Cart) {
-  return Array.from(laptopsById.values()).flatMap((laptop) => {
-    const quantity = cart[laptop.id];
+export function changeQuantity(laptop: Laptop, change: number | "remove") {
+  const cart = parseCart(readCart());
+  const quantity = change === "remove" ? 0 : Math.min(99, (cart[laptop.id] ?? cart[laptop.slug] ?? 0) + change);
+  delete cart[laptop.slug];
+  if (quantity > 0) cart[laptop.id] = quantity;
+  else delete cart[laptop.id];
+  writeCart(cart);
+}
+
+export function clearPurchased(items: CartItem[]) {
+  const cart = parseCart(readCart());
+  for (const { laptop, quantity } of items) {
+    const remaining = (cart[laptop.id] ?? cart[laptop.slug] ?? 0) - quantity;
+    delete cart[laptop.id];
+    delete cart[laptop.slug];
+    if (remaining > 0) cart[laptop.id] = remaining;
+  }
+  writeCart(cart);
+}
+
+export type CartItem = { laptop: Laptop; quantity: number };
+
+export function cartItems(snapshot: string, laptops: Laptop[]): CartItem[] {
+  const cart = parseCart(snapshot);
+  return laptops.flatMap((laptop) => {
+    const quantity = cart[laptop.id] ?? cart[laptop.slug];
     return quantity ? [{ laptop, quantity }] : [];
   });
 }
 
-export function orderLink(items: ReturnType<typeof cartItems>, total: number) {
-  const lines = items.map(({ laptop, quantity }) =>
-    `• ${laptop.name} (${laptop.ram} / ${laptop.storage}) × ${quantity} — ${pkr(laptop.price)} PKR each, ${pkr(laptop.price * quantity)} PKR line total`,
-  );
+export function orderLink(items: OrderItem[], total: number, details: string[] = []) {
   return whatsapp([
-    "Hi LaptopWave, I'd like to place an order:",
+    "Hi LaptopWave, I'd like to place an order.",
+    ...details,
     "",
-    ...lines,
+    ...items.map(({ name, quantity, unit_price_pkr }) => `• ${name} × ${quantity} — ${pkr(unit_price_pkr * quantity)}`),
     "",
-    `Items subtotal: ${pkr(total)} PKR`,
+    `Items subtotal: ${pkr(total)}`,
     "Please confirm availability, exact-unit video, delivery charges and payment options.",
   ].join("\n"));
 }

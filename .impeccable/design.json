@@ -1,460 +1,340 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T19:22:07.456Z",
+  "generatedAt": "2026-12-25T09:51:18.480Z",
   "title": "Design System: LaptopWave",
   "extensions": {
     "colorMeta": {
-      "cobalt": {
-        "role": "primary",
-        "displayName": "Signal Cobalt",
-        "tonalRamp": [
-          "oklch(15% 0.1763 260.0)",
-          "oklch(26% 0.1763 260.0)",
-          "oklch(38% 0.1763 260.0)",
-          "oklch(49% 0.1763 260.0)",
-          "oklch(61% 0.1763 260.0)",
-          "oklch(72% 0.1763 260.0)",
-          "oklch(84% 0.1763 260.0)",
-          "oklch(95% 0.1763 260.0)"
-        ]
-      },
-      "cobalt-hover": {
-        "role": "primary",
-        "displayName": "Signal Cobalt Hover",
-        "tonalRamp": [
-          "oklch(15% 0.1377 258.3)",
-          "oklch(26% 0.1377 258.3)",
-          "oklch(38% 0.1377 258.3)",
-          "oklch(49% 0.1377 258.3)",
-          "oklch(61% 0.1377 258.3)",
-          "oklch(72% 0.1377 258.3)",
-          "oklch(84% 0.1377 258.3)",
-          "oklch(95% 0.1377 258.3)"
-        ]
-      },
-      "blue-tint": {
-        "role": "primary",
-        "displayName": "Blue Tint",
-        "tonalRamp": [
-          "oklch(15% 0.0166 259.4)",
-          "oklch(26% 0.0166 259.4)",
-          "oklch(38% 0.0166 259.4)",
-          "oklch(49% 0.0166 259.4)",
-          "oklch(61% 0.0166 259.4)",
-          "oklch(72% 0.0166 259.4)",
-          "oklch(84% 0.0166 259.4)",
-          "oklch(95% 0.0166 259.4)"
-        ]
-      },
-      "emerald": {
-        "role": "secondary",
-        "displayName": "WhatsApp Emerald",
-        "tonalRamp": [
-          "oklch(15% 0.1371 150.1)",
-          "oklch(26% 0.1371 150.1)",
-          "oklch(38% 0.1371 150.1)",
-          "oklch(49% 0.1371 150.1)",
-          "oklch(61% 0.1371 150.1)",
-          "oklch(72% 0.1371 150.1)",
-          "oklch(84% 0.1371 150.1)",
-          "oklch(95% 0.1371 150.1)"
-        ]
-      },
-      "emerald-hover": {
-        "role": "secondary",
-        "displayName": "WhatsApp Emerald Hover",
-        "tonalRamp": [
-          "oklch(15% 0.1161 150.5)",
-          "oklch(26% 0.1161 150.5)",
-          "oklch(38% 0.1161 150.5)",
-          "oklch(49% 0.1161 150.5)",
-          "oklch(61% 0.1161 150.5)",
-          "oklch(72% 0.1161 150.5)",
-          "oklch(84% 0.1161 150.5)",
-          "oklch(95% 0.1161 150.5)"
-        ]
-      },
-      "emerald-ink": {
-        "role": "secondary",
-        "displayName": "Emerald Ink",
-        "tonalRamp": [
-          "oklch(15% 0.1082 152.3)",
-          "oklch(26% 0.1082 152.3)",
-          "oklch(38% 0.1082 152.3)",
-          "oklch(49% 0.1082 152.3)",
-          "oklch(61% 0.1082 152.3)",
-          "oklch(72% 0.1082 152.3)",
-          "oklch(84% 0.1082 152.3)",
-          "oklch(95% 0.1082 152.3)"
-        ]
-      },
-      "green-tint": {
-        "role": "secondary",
-        "displayName": "Green Tint",
-        "tonalRamp": [
-          "oklch(15% 0.0149 151.8)",
-          "oklch(26% 0.0149 151.8)",
-          "oklch(38% 0.0149 151.8)",
-          "oklch(49% 0.0149 151.8)",
-          "oklch(61% 0.0149 151.8)",
-          "oklch(72% 0.0149 151.8)",
-          "oklch(84% 0.0149 151.8)",
-          "oklch(95% 0.0149 151.8)"
-        ]
-      },
-      "canvas": {
+      "paper": {
         "role": "neutral",
-        "displayName": "Warm Alabaster",
+        "displayName": "Pure White",
         "tonalRamp": [
-          "oklch(15% 0.0026 106.4)",
-          "oklch(26% 0.0026 106.4)",
-          "oklch(38% 0.0026 106.4)",
-          "oklch(49% 0.0026 106.4)",
-          "oklch(61% 0.0026 106.4)",
-          "oklch(72% 0.0026 106.4)",
-          "oklch(84% 0.0026 106.4)",
-          "oklch(95% 0.0026 106.4)"
-        ]
-      },
-      "studio": {
-        "role": "neutral",
-        "displayName": "Studio White",
-        "tonalRamp": [
-          "oklch(15% 0.0000 0)",
-          "oklch(26% 0.0000 0)",
-          "oklch(38% 0.0000 0)",
-          "oklch(49% 0.0000 0)",
-          "oklch(61% 0.0000 0)",
-          "oklch(72% 0.0000 0)",
-          "oklch(84% 0.0000 0)",
-          "oklch(95% 0.0000 0)"
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
         ]
       },
       "ink": {
         "role": "neutral",
-        "displayName": "Deep Ink",
+        "displayName": "Jet Black",
         "tonalRamp": [
-          "oklch(15% 0.0044 264.5)",
-          "oklch(26% 0.0044 264.5)",
-          "oklch(38% 0.0044 264.5)",
-          "oklch(49% 0.0044 264.5)",
-          "oklch(61% 0.0044 264.5)",
-          "oklch(72% 0.0044 264.5)",
-          "oklch(84% 0.0044 264.5)",
-          "oklch(95% 0.0044 264.5)"
+          "oklch(15% 0.0021 286.1)",
+          "oklch(26% 0.0021 286.1)",
+          "oklch(38% 0.0021 286.1)",
+          "oklch(49% 0.0021 286.1)",
+          "oklch(61% 0.0021 286.1)",
+          "oklch(72% 0.0021 286.1)",
+          "oklch(84% 0.0021 286.1)",
+          "oklch(95% 0.0021 286.1)"
         ]
       },
       "muted": {
         "role": "neutral",
-        "displayName": "Technical Ink",
+        "displayName": "Muted Slate",
         "tonalRamp": [
-          "oklch(15% 0.0129 256.7)",
-          "oklch(26% 0.0129 256.7)",
-          "oklch(38% 0.0129 256.7)",
-          "oklch(49% 0.0129 256.7)",
-          "oklch(61% 0.0129 256.7)",
-          "oklch(72% 0.0129 256.7)",
-          "oklch(84% 0.0129 256.7)",
-          "oklch(95% 0.0129 256.7)"
+          "oklch(15% 0.0146 285.8)",
+          "oklch(26% 0.0146 285.8)",
+          "oklch(38% 0.0146 285.8)",
+          "oklch(49% 0.0146 285.8)",
+          "oklch(61% 0.0146 285.8)",
+          "oklch(72% 0.0146 285.8)",
+          "oklch(84% 0.0146 285.8)",
+          "oklch(95% 0.0146 285.8)"
+        ]
+      },
+      "studio": {
+        "role": "neutral",
+        "displayName": "Studio Gray",
+        "tonalRamp": [
+          "oklch(15% 0.0029 264.5)",
+          "oklch(26% 0.0029 264.5)",
+          "oklch(38% 0.0029 264.5)",
+          "oklch(49% 0.0029 264.5)",
+          "oklch(61% 0.0029 264.5)",
+          "oklch(72% 0.0029 264.5)",
+          "oklch(84% 0.0029 264.5)",
+          "oklch(95% 0.0029 264.5)"
         ]
       },
       "line": {
         "role": "neutral",
-        "displayName": "Hairline",
+        "displayName": "Hairline Gray",
         "tonalRamp": [
-          "oklch(15% 0.0054 106.5)",
-          "oklch(26% 0.0054 106.5)",
-          "oklch(38% 0.0054 106.5)",
-          "oklch(49% 0.0054 106.5)",
-          "oklch(61% 0.0054 106.5)",
-          "oklch(72% 0.0054 106.5)",
-          "oklch(84% 0.0054 106.5)",
-          "oklch(95% 0.0054 106.5)"
+          "oklch(15% 0.0058 264.5)",
+          "oklch(26% 0.0058 264.5)",
+          "oklch(38% 0.0058 264.5)",
+          "oklch(49% 0.0058 264.5)",
+          "oklch(61% 0.0058 264.5)",
+          "oklch(72% 0.0058 264.5)",
+          "oklch(84% 0.0058 264.5)",
+          "oklch(95% 0.0058 264.5)"
         ]
       },
-      "warm-paper": {
-        "role": "neutral",
-        "displayName": "Warm Paper",
-        "tonalRamp": [
-          "oklch(15% 0.0067 97.4)",
-          "oklch(26% 0.0067 97.4)",
-          "oklch(38% 0.0067 97.4)",
-          "oklch(49% 0.0067 97.4)",
-          "oklch(61% 0.0067 97.4)",
-          "oklch(72% 0.0067 97.4)",
-          "oklch(84% 0.0067 97.4)",
-          "oklch(95% 0.0067 97.4)"
-        ]
-      },
-      "control-line": {
-        "role": "neutral",
-        "displayName": "Control Line",
-        "tonalRamp": [
-          "oklch(15% 0.0055 117.9)",
-          "oklch(26% 0.0055 117.9)",
-          "oklch(38% 0.0055 117.9)",
-          "oklch(49% 0.0055 117.9)",
-          "oklch(61% 0.0055 117.9)",
-          "oklch(72% 0.0055 117.9)",
-          "oklch(84% 0.0055 117.9)",
-          "oklch(95% 0.0055 117.9)"
-        ]
-      },
-      "imported-paper": {
-        "role": "neutral",
-        "displayName": "Imported Paper",
-        "tonalRamp": [
-          "oklch(15% 0.0054 95.1)",
-          "oklch(26% 0.0054 95.1)",
-          "oklch(38% 0.0054 95.1)",
-          "oklch(49% 0.0054 95.1)",
-          "oklch(61% 0.0054 95.1)",
-          "oklch(72% 0.0054 95.1)",
-          "oklch(84% 0.0054 95.1)",
-          "oklch(95% 0.0054 95.1)"
-        ]
-      },
-      "imported-ink": {
-        "role": "neutral",
-        "displayName": "Imported Ink",
-        "tonalRamp": [
-          "oklch(15% 0.0378 77.5)",
-          "oklch(26% 0.0378 77.5)",
-          "oklch(38% 0.0378 77.5)",
-          "oklch(49% 0.0378 77.5)",
-          "oklch(61% 0.0378 77.5)",
-          "oklch(72% 0.0378 77.5)",
-          "oklch(84% 0.0378 77.5)",
-          "oklch(95% 0.0378 77.5)"
-        ]
-      },
-      "new-paper": {
+      "lime": {
         "role": "primary",
-        "displayName": "New Paper",
+        "displayName": "Electric Lime",
         "tonalRamp": [
-          "oklch(15% 0.0159 253.9)",
-          "oklch(26% 0.0159 253.9)",
-          "oklch(38% 0.0159 253.9)",
-          "oklch(49% 0.0159 253.9)",
-          "oklch(61% 0.0159 253.9)",
-          "oklch(72% 0.0159 253.9)",
-          "oklch(84% 0.0159 253.9)",
-          "oklch(95% 0.0159 253.9)"
+          "oklch(15% 0.2233 123.2)",
+          "oklch(26% 0.2233 123.2)",
+          "oklch(38% 0.2233 123.2)",
+          "oklch(49% 0.2233 123.2)",
+          "oklch(61% 0.2233 123.2)",
+          "oklch(72% 0.2233 123.2)",
+          "oklch(84% 0.2233 123.2)",
+          "oklch(95% 0.2233 123.2)"
         ]
       },
-      "new-ink": {
+      "lime-hover": {
         "role": "primary",
-        "displayName": "New Ink",
+        "displayName": "Electric Lime Hover",
         "tonalRamp": [
-          "oklch(15% 0.1048 254.4)",
-          "oklch(26% 0.1048 254.4)",
-          "oklch(38% 0.1048 254.4)",
-          "oklch(49% 0.1048 254.4)",
-          "oklch(61% 0.1048 254.4)",
-          "oklch(72% 0.1048 254.4)",
-          "oklch(84% 0.1048 254.4)",
-          "oklch(95% 0.1048 254.4)"
+          "oklch(15% 0.2131 124.0)",
+          "oklch(26% 0.2131 124.0)",
+          "oklch(38% 0.2131 124.0)",
+          "oklch(49% 0.2131 124.0)",
+          "oklch(61% 0.2131 124.0)",
+          "oklch(72% 0.2131 124.0)",
+          "oklch(84% 0.2131 124.0)",
+          "oklch(95% 0.2131 124.0)"
+        ]
+      },
+      "pale": {
+        "role": "primary",
+        "displayName": "Pale Lime",
+        "tonalRamp": [
+          "oklch(15% 0.0554 122.8)",
+          "oklch(26% 0.0554 122.8)",
+          "oklch(38% 0.0554 122.8)",
+          "oklch(49% 0.0554 122.8)",
+          "oklch(61% 0.0554 122.8)",
+          "oklch(72% 0.0554 122.8)",
+          "oklch(84% 0.0554 122.8)",
+          "oklch(95% 0.0554 122.8)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Deep Olive",
+        "tonalRamp": [
+          "oklch(15% 0.1101 124.7)",
+          "oklch(26% 0.1101 124.7)",
+          "oklch(38% 0.1101 124.7)",
+          "oklch(49% 0.1101 124.7)",
+          "oklch(61% 0.1101 124.7)",
+          "oklch(72% 0.1101 124.7)",
+          "oklch(84% 0.1101 124.7)",
+          "oklch(95% 0.1101 124.7)"
+        ]
+      },
+      "field-line": {
+        "role": "neutral",
+        "displayName": "Field Border",
+        "tonalRamp": [
+          "oklch(15% 0.0154 272.6)",
+          "oklch(26% 0.0154 272.6)",
+          "oklch(38% 0.0154 272.6)",
+          "oklch(49% 0.0154 272.6)",
+          "oklch(61% 0.0154 272.6)",
+          "oklch(72% 0.0154 272.6)",
+          "oklch(84% 0.0154 272.6)",
+          "oklch(95% 0.0154 272.6)"
+        ]
+      },
+      "card-line": {
+        "role": "neutral",
+        "displayName": "Card Border",
+        "tonalRamp": [
+          "oklch(15% 0.0059 264.5)",
+          "oklch(26% 0.0059 264.5)",
+          "oklch(38% 0.0059 264.5)",
+          "oklch(49% 0.0059 264.5)",
+          "oklch(61% 0.0059 264.5)",
+          "oklch(72% 0.0059 264.5)",
+          "oklch(84% 0.0059 264.5)",
+          "oklch(95% 0.0059 264.5)"
+        ]
+      },
+      "error": {
+        "role": "neutral",
+        "displayName": "Error Red",
+        "tonalRamp": [
+          "oklch(15% 0.1639 26.2)",
+          "oklch(26% 0.1639 26.2)",
+          "oklch(38% 0.1639 26.2)",
+          "oklch(49% 0.1639 26.2)",
+          "oklch(61% 0.1639 26.2)",
+          "oklch(72% 0.1639 26.2)",
+          "oklch(84% 0.1639 26.2)",
+          "oklch(95% 0.1639 26.2)"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Lead storefront headlines."
+        "purpose": "Storefront hero headline."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Standard section headings."
+        "purpose": "Storefront section heading."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Catalog product names."
+        "purpose": "Product name on a catalog card."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Primary reading copy and interface text."
+        "purpose": "Supporting paragraphs and explanatory copy."
       },
       "action": {
         "displayName": "Action",
-        "purpose": "Compact button typography."
+        "purpose": "Text inside storefront and workspace buttons."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Condition badges."
-      },
-      "technical": {
-        "displayName": "Technical",
-        "purpose": "Catalog hardware specifications."
+        "purpose": "Field labels and filter legends."
       },
       "price": {
         "displayName": "Price",
-        "purpose": "Tabular PKR amounts in the catalog and drawers."
+        "purpose": "Bold, tabular PKR price on a catalog card."
       }
     },
     "shadows": [
       {
-        "name": "mobile-navigation",
-        "value": "0 8px 24px #11121416",
-        "purpose": "Separates the open navigation disclosure from the page."
-      },
-      {
-        "name": "right-drawer",
-        "value": "-12px 0 45px #11121429",
-        "purpose": "Lifts the active modal drawer at its left edge."
+        "name": "drawer",
+        "value": "-8px 0 36px #11121820",
+        "purpose": "Directional separation for open dialogs."
       }
     ],
     "motion": [
       {
-        "name": "button-transition",
-        "value": "160ms ease",
-        "purpose": "Changes button fill, border, and text color on hover."
+        "name": "drawer-entry",
+        "value": ".24s cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Enter from a 28px horizontal offset with an opacity fade."
       },
       {
-        "name": "drawer-entry",
-        "value": "280ms cubic-bezier(.16, 1, .3, 1)",
-        "purpose": "Translates the modal into place from the right edge."
+        "name": "studio-photo-hover",
+        "value": "scale .28s ease",
+        "purpose": "Scale category art to 1.045 and product photos to 1.035 on hover."
+      },
+      {
+        "name": "reduced-motion",
+        "value": ".01ms",
+        "purpose": "Shorten transitions and animations and use automatic scrolling when reduced motion is requested."
       }
     ],
     "breakpoints": [
       {
-        "name": "compact-phone",
-        "value": "360px"
-      },
-      {
-        "name": "single-column-catalog",
-        "value": "510px"
-      },
-      {
-        "name": "stacked-storefront",
-        "value": "670px"
-      },
-      {
-        "name": "disclosure-navigation",
-        "value": "850px"
-      },
-      {
-        "name": "reduced-gutters",
+        "name": "tight-header",
         "value": "1050px"
+      },
+      {
+        "name": "stacked-layout",
+        "value": "720px"
+      },
+      {
+        "name": "compact-phone",
+        "value": "420px"
       }
     ]
   },
   "components": [
     {
-      "name": "Primary Button",
+      "name": "Primary button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Principal browsing or in-site action.",
-      "html": "<button type=\"button\" class=\"ds-button-primary\">Browse laptops <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14m-7-7 7 7 7-7\"/></svg></button>",
-      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; gap: 8px; padding: 9px 14px; border: 1px solid transparent; border-radius: 6px; background: var(--color-cobalt, #0f52ba); color: var(--color-studio, #fff); font: 650 13px/1.25 var(--font-body, Inter), sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .16s, border-color .16s, color .16s; } .ds-button-primary svg { flex-shrink: 0; } .ds-button-primary:hover { background: #0b438f; } .ds-button-primary:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-button-primary { transition: none; } }"
+      "description": "Electric-lime pill for the principal action.",
+      "html": "<button type=\"button\" class=\"ds-primary\">Shop laptops <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14m-7-7 7 7-7 7\"/></svg></button>",
+      "css": ".ds-primary { display: inline-flex; align-items: center; justify-content: center; gap: .55em; color: var(--ink, #0A0A0B); font: 800 1rem/1.2 Plus Jakarta Sans Variable, sans-serif; text-align: center; min-height: 42px; padding: .65em 1.16em; border: 1px solid transparent; border-radius: 999px; background: var(--lime, #C6F806); cursor: pointer; } .ds-primary:hover:enabled { background: var(--lime-hover, #B4E600); } .ds-primary:disabled { cursor: default; opacity: .48; } .ds-primary:focus-visible { outline: 2px solid #455C00; outline-offset: 3px; }"
     },
     {
-      "name": "Outline Button",
+      "name": "Outline button",
       "kind": "button",
       "refersTo": "button-outline",
-      "description": "Secondary actions, including adding an item from a catalog card.",
-      "html": "<button type=\"button\" class=\"ds-button-outline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12l3 4v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7l3-4zm-3 4h18M16 11a4 4 0 0 1-8 0\"/></svg> Add to cart</button>",
-      "css": ".ds-button-outline { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; gap: 8px; padding: 9px 14px; border: 1px solid var(--control-line, #d5d6d2); border-radius: 6px; background: var(--color-studio, #fff); color: var(--color-ink, #111214); font: 650 13px/1.25 var(--font-body, Inter), sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .16s, border-color .16s, color .16s; } .ds-button-outline svg { flex-shrink: 0; } .ds-button-outline:hover { background: var(--color-canvas, #f7f7f5); border-color: #9fa6ad; } .ds-button-outline:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-button-outline { transition: none; } }"
+      "description": "White hairline pill for a secondary action.",
+      "html": "<button type=\"button\" class=\"ds-outline\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 15.7-4.5Z\"/><path d=\"M9.1 8.1c-.3 0-.9.4-1 1.3-.2 1.8 2.8 5.5 4.1 6.1 1 .4 2.7.4 3-.7l.1-.8-2.1-1.1-.7.8c-.8-.3-2.1-1.3-2.5-2.2l.6-.8-1.5-2.6Z\" fill=\"currentColor\" stroke=\"none\"/></svg> Order on WhatsApp</button>",
+      "css": ".ds-outline { display: inline-flex; align-items: center; justify-content: center; gap: .55em; color: var(--ink, #0A0A0B); font: 800 1rem/1.2 Plus Jakarta Sans Variable, sans-serif; text-align: center; min-height: 42px; padding: .65em 1.16em; border: 1px solid var(--line, #E5E7EB); border-radius: 999px; background: var(--paper, #FFFFFF); cursor: pointer; } .ds-outline:hover { background: var(--studio, #F3F4F6); } .ds-outline:focus-visible { outline: 2px solid #455C00; outline-offset: 3px; }"
     },
     {
-      "name": "WhatsApp Button",
+      "name": "Quick-add circle",
       "kind": "button",
-      "refersTo": "button-whatsapp",
-      "description": "Direct shop contact and order actions.",
-      "html": "<button type=\"button\" class=\"ds-button-whatsapp\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 15.7-4.5Z\"/><path d=\"M9.1 8.1c-.3 0-.9.4-1 1.3-.2 1.8 2.8 5.5 5.7 6.2.9.2 1.8-.6 1.9-1.2.1-.3-1.8-1.5-2.1-1.4-.3 0-.6.7-.8.8-.3.2-1.1-.2-1.9-.9-.8-.8-1.1-1.4-1-1.6.1-.3.6-.6.5-.9-.1-.3-.6-2.3-1.3-2.3Z\" fill=\"currentColor\" stroke=\"none\"/></svg> Order on WhatsApp</button>",
-      "css": ".ds-button-whatsapp { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; gap: 8px; padding: 9px 14px; border: 1px solid transparent; border-radius: 6px; background: var(--color-emerald, #15803d); color: var(--color-studio, #fff); font: 650 13px/1.25 var(--font-body, Inter), sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .16s, border-color .16s, color .16s; } .ds-button-whatsapp svg { flex-shrink: 0; } .ds-button-whatsapp:hover { background: #116832; } .ds-button-whatsapp:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-button-whatsapp { transition: none; } }"
+      "refersTo": "quick-add",
+      "description": "Circular cart action paired with the price on product cards.",
+      "html": "<button type=\"button\" class=\"ds-quick-add\" aria-label=\"Add ASUS ROG Zephyrus G14 to cart\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"/></svg></button>",
+      "css": ".ds-quick-add { display: grid; place-items: center; color: var(--ink, #0A0A0B); flex: none; width: clamp(31px, 3.2vw, 44px); aspect-ratio: 1; padding: 0; border: 0; border-radius: 50%; background: var(--lime, #C6F806); cursor: pointer; } .ds-quick-add:hover:enabled { background: var(--lime-hover, #B4E600); } .ds-quick-add:disabled { cursor: default; opacity: .48; } .ds-quick-add:focus-visible { outline: 2px solid #455C00; outline-offset: 3px; } @media (max-width: 420px) { .ds-quick-add svg { width: 19px; } }"
     },
     {
-      "name": "Tinted WhatsApp Button",
-      "kind": "button",
-      "refersTo": "button-whatsapp-soft",
-      "description": "Compact contact or order actions in the header and catalog.",
-      "html": "<button type=\"button\" class=\"ds-button-whatsapp-soft\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 15.7-4.5Z\"/><path d=\"M9.1 8.1c-.3 0-.9.4-1 1.3-.2 1.8 2.8 5.5 5.7 6.2.9.2 1.8-.6 1.9-1.2.1-.3-1.8-1.5-2.1-1.4-.3 0-.6.7-.8.8-.3.2-1.1-.2-1.9-.9-.8-.8-1.1-1.4-1-1.6.1-.3.6-.6.5-.9-.1-.3-.6-2.3-1.3-2.3Z\" fill=\"currentColor\" stroke=\"none\"/></svg> Order on WhatsApp</button>",
-      "css": ".ds-button-whatsapp-soft { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; gap: 8px; padding: 9px 14px; border: 1px solid #d6e8da; border-radius: 6px; background: var(--green-tint, #ecf6ee); color: #176838; font: 650 13px/1.25 var(--font-body, Inter), sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .16s, border-color .16s, color .16s; } .ds-button-whatsapp-soft svg { flex-shrink: 0; } .ds-button-whatsapp-soft:hover { background: #dceee0; border-color: #abcfb3; } .ds-button-whatsapp-soft:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-button-whatsapp-soft { transition: none; } }"
-    },
-    {
-      "name": "Catalog Search",
+      "name": "Header search",
       "kind": "input",
       "refersTo": "search-field",
-      "description": "Outlined search field for the model, brand, or hardware specifications.",
-      "html": "<label class=\"ds-search\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/></svg><input type=\"search\" aria-label=\"Search laptops\" placeholder=\"Search model, brand or specs\"></label>",
-      "css": ".ds-search { display: flex; align-items: center; box-sizing: border-box; min-height: 43px; border: 1px solid var(--control-line, #d5d6d2); border-radius: 5px; background: var(--color-studio, #fff); color: var(--color-muted, #5a5f66); } .ds-search svg { flex: none; margin-left: 11px; } .ds-search input { min-width: 0; align-self: stretch; flex: 1; border: 0; padding: 6px 9px; background: transparent; color: var(--color-ink, #111214); caret-color: var(--color-cobalt, #0f52ba); font: 14px var(--font-body, Inter), sans-serif; } .ds-search input::placeholder { color: var(--color-muted, #5a5f66); opacity: 1; } .ds-search:focus-within { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 2px; } .ds-search input:focus-visible { outline: 0; }"
+      "description": "Cool gray search pill with a leading line icon.",
+      "html": "<form class=\"ds-header-search\" role=\"search\"><button aria-label=\"Search\" type=\"button\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.35-4.35\"/></svg></button><input type=\"search\" aria-label=\"Search laptops\" placeholder=\"Search laptops...\"></form>",
+      "css": ".ds-header-search { display: flex; align-items: center; width: clamp(152px, 21vw, 330px); min-height: 43px; border: 1px solid #d9dce0; background: var(--studio, #F3F4F6); border-radius: 999px; color: var(--ink, #0A0A0B); } .ds-header-search input { min-width: 0; width: 100%; border: 0; background: transparent; padding: .55rem .68rem .55rem 0; font: .88rem Plus Jakarta Sans Variable, sans-serif; color: inherit; outline: none; } .ds-header-search input::placeholder { color: #3b3b42; } .ds-header-search button { display: grid; place-items: center; padding: 0; width: 40px; flex: none; color: inherit; border: 0; background: transparent; cursor: pointer; } .ds-header-search:focus-within { outline: 2px solid #455C00; outline-offset: 2px; }"
     },
     {
-      "name": "Storefront Navigation",
+      "name": "Form field",
+      "kind": "input",
+      "refersTo": "form-field",
+      "description": "Labeled fields shared by filters, checkout and admin forms.",
+      "html": "<label class=\"ds-field\">Search <input type=\"search\" placeholder=\"Model, brand or specs\"></label>",
+      "css": ".ds-field { display: grid; gap: .34rem; color: var(--ink, #0A0A0B); font: 750 .82rem Plus Jakarta Sans Variable, sans-serif; } .ds-field input { box-sizing: border-box; width: 100%; min-height: 40px; border: 1px solid #81848E; border-radius: 9px; background: var(--paper, #FFFFFF); color: inherit; caret-color: #455C00; padding: .54rem .56rem; font: 550 .88rem Plus Jakarta Sans Variable, sans-serif; } .ds-field input:focus-visible { outline: 2px solid #455C00; outline-offset: 1px; }"
+    },
+    {
+      "name": "Storefront navigation",
       "kind": "nav",
       "refersTo": "navigation",
-      "description": "Wordmark and section links on the sticky white navigation surface.",
-      "html": "<header class=\"ds-nav\"><a class=\"ds-wordmark\" href=\"#top\"><svg width=\"34\" height=\"34\" viewBox=\"0 0 36 36\" aria-hidden=\"true\"><rect width=\"36\" height=\"36\" rx=\"7\" fill=\"currentColor\"/><path d=\"m7 19 5-6 5 9 5-9 4 6h3\" fill=\"none\" stroke=\"white\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>LaptopWave</a><nav class=\"ds-nav-links\" aria-label=\"Main navigation\"><a href=\"#catalog\">Catalog</a><a href=\"#why-laptopwave\">Why LaptopWave</a><a href=\"#how-it-works\">How It Works</a><a href=\"#faq\">FAQ</a></nav><details class=\"ds-nav-menu\"><summary aria-label=\"Navigation menu\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6h16M4 12h16M4 18h16\"/></svg></summary><nav aria-label=\"Mobile navigation\"><a href=\"#catalog\">Catalog</a><a href=\"#why-laptopwave\">Why LaptopWave</a><a href=\"#how-it-works\">How It Works</a><a href=\"#faq\">FAQ</a></nav></details></header>",
-      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 69px; padding-inline: 16px; background: var(--color-studio, #fff); color: var(--color-ink, #111214); border-bottom: 1px solid var(--color-line, #e4e4e0); container-type: inline-size; } .ds-nav a { color: inherit; text-decoration: none; } .ds-nav a:hover { color: var(--color-cobalt, #0f52ba); } .ds-nav a:focus-visible, .ds-nav summary:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } .ds-wordmark { display: inline-flex; align-items: center; gap: 9px; font: 700 25px/1 var(--font-display, \"Space Grotesk\"), sans-serif; letter-spacing: -.055em; white-space: nowrap; } .ds-wordmark svg { flex: none; color: var(--color-cobalt, #0f52ba); } .ds-nav-links { display: flex; align-items: center; gap: clamp(14px, 2.25vw, 34px); font: 580 13px var(--font-body, Inter), sans-serif; white-space: nowrap; } .ds-nav-menu { display: none; position: relative; font: 580 13px var(--font-body, Inter), sans-serif; } .ds-nav-menu summary { display: grid; place-items: center; width: 42px; height: 42px; list-style: none; cursor: pointer; } .ds-nav-menu summary::-webkit-details-marker { display: none; } .ds-nav-menu nav { position: absolute; z-index: 1; top: calc(100% + 8px); right: 0; display: grid; width: 184px; padding: 5px; border: 1px solid var(--color-line, #e4e4e0); border-radius: var(--radius, 8px); background: var(--color-studio, #fff); box-shadow: 0 8px 24px #11121416; } .ds-nav-menu a { padding: 9px 10px; } .ds-nav-menu a:hover { background: var(--blue-tint, #eaf1fc); } @container (max-width: 490px) { .ds-nav-links { display: none; } .ds-nav-menu { display: block; } }"
+      "description": "Black wordmark and links with a lime bolt and cart counter.",
+      "html": "<header class=\"ds-nav\"><a href=\"/\" class=\"ds-wordmark\"><svg viewBox=\"0 0 36 36\" aria-hidden=\"true\"><path fill=\"currentColor\" d=\"M23.8 1.5 5 20.8h12.1l-5 13.7 18.9-20H19.2l4.6-13Z\"/></svg>LaptopWave</a><nav class=\"ds-nav-links\" aria-label=\"Main navigation\"><a href=\"/#catalog\">Laptops</a><button type=\"button\">Gaming</button><button type=\"button\">Deals</button><button type=\"button\">Compare</button></nav><button type=\"button\" class=\"ds-nav-bag\" aria-label=\"Open cart, 0 items\"><svg width=\"25\" height=\"25\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12l3 4v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7l3-4Zm-3 4h18m-5 4a4 4 0 0 1-8 0\"/></svg><span>0</span></button></header>",
+      "css": ".ds-nav { display: flex; align-items: center; flex-wrap: wrap; gap: clamp(13px, 2.3vw, 36px); background: var(--paper, #FFFFFF); color: var(--ink, #0A0A0B); padding-inline: clamp(18px, 3.2vw, 58px); min-height: clamp(63px, 6.06vw, 90px); font: 800 clamp(.86rem, 1.38vw, 1.19rem) Plus Jakarta Sans Variable, sans-serif; } .ds-nav a { color: inherit; text-decoration: none; } .ds-wordmark { display: inline-flex; align-items: center; gap: .15em; font-size: clamp(1.65rem, 2.8vw, 2.8rem); line-height: 1; letter-spacing: -.052em; } .ds-wordmark svg { width: 1.05em; height: 1.13em; color: var(--lime, #C6F806); } .ds-nav-links { display: flex; justify-content: space-evenly; gap: 13px; flex: 1; } .ds-nav button { color: inherit; font: inherit; background: transparent; border: 0; padding: 0; cursor: pointer; } .ds-nav-links :is(a, button):hover { text-decoration: underline; } .ds-nav .ds-nav-bag { position: relative; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; } .ds-nav-bag:hover { background: var(--studio, #F3F4F6); } .ds-nav-bag span { position: absolute; inset: 0 0 auto auto; min-width: 17px; height: 17px; display: grid; place-items: center; border-radius: 20px; background: var(--lime, #C6F806); font: 800 10px/1 Plus Jakarta Sans Variable, sans-serif; } .ds-nav :is(a, button):focus-visible { outline: 2px solid #455C00; outline-offset: 3px; } @media (max-width: 720px) { .ds-nav-links { flex-basis: 100%; order: 1; justify-content: space-between; } .ds-nav-bag { margin-left: auto; } }"
     },
     {
-      "name": "Category Filter",
-      "kind": "chip",
-      "refersTo": "category-selected",
-      "description": "A category toggle with its selected cobalt treatment.",
-      "html": "<button class=\"ds-category\" type=\"button\" aria-pressed=\"true\">All laptops</button>",
-      "css": ".ds-category { min-height: 37px; padding: 6px 13px; border: 1px solid var(--color-line, #e4e4e0); border-radius: 5px; background: var(--color-studio, #fff); color: var(--color-ink, #111214); font: 580 13px var(--font-body, Inter), sans-serif; cursor: pointer; } .ds-category:hover { border-color: #b2c5e4; } .ds-category[aria-pressed=\"true\"] { color: var(--color-cobalt, #0f52ba); background: var(--blue-tint, #eaf1fc); border-color: #b9cdeb; } .ds-category:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; }"
-    },
-    {
-      "name": "Condition Badges",
-      "kind": "chip",
-      "refersTo": "condition-imported",
-      "description": "Warm imported grade and cool box-pack status treatments.",
-      "html": "<span class=\"ds-condition\">Grade A+ Imported</span> <span class=\"ds-condition ds-condition-new\">Box-Pack New</span>",
-      "css": ".ds-condition { display: inline-block; padding: 5px 8px; border: 1px solid #ded9cc; border-radius: 4px; background: #fdfcf8; color: #564833; font: 650 11px/1.25 var(--font-body, Inter), sans-serif; } .ds-condition-new { background: #edf5ff; border-color: #ccdbee; color: #204f86; }"
-    },
-    {
-      "name": "Product Card",
+      "name": "Product card",
       "kind": "card",
       "refersTo": "product-card",
-      "description": "A studio image above the model, technical details, PKR price, and purchase actions.",
-      "html": "<article class=\"ds-card\"><button class=\"ds-card-photo\" type=\"button\" aria-label=\"View full specs for Dell Latitude 7420\"><img src=\"data:image/jpeg;base64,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\" alt=\"Dell laptop studio reference\"><span class=\"ds-card-condition\">Grade A+ Imported</span><span class=\"ds-card-arrow\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></span></button><div class=\"ds-card-body\"><h3>Dell Latitude 7420</h3><p class=\"ds-card-specs\">i5-1145G7 · 16GB · 256GB NVMe</p><div class=\"ds-card-price-row\"><strong>Rs 89,500</strong><button class=\"ds-card-link\" type=\"button\">Full specs <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></button></div><div class=\"ds-card-actions\"><button class=\"ds-card-add\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 3h12l3 4v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7l3-4zm-3 4h18M16 11a4 4 0 0 1-8 0\"/></svg> Add to cart</button><button class=\"ds-card-order\" type=\"button\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.5 11.8a8.5 8.5 0 0 1-12.7 7.4L3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 15.7-4.5Z\"/><path d=\"M9.1 8.1c-.3 0-.9.4-1 1.3-.2 1.8 2.8 5.5 5.7 6.2.9.2 1.8-.6 1.9-1.2.1-.3-1.8-1.5-2.1-1.4-.3 0-.6.7-.8.8-.3.2-1.1-.2-1.9-.9-.8-.8-1.1-1.4-1-1.6.1-.3.6-.6.5-.9-.1-.3-.6-2.3-1.3-2.3Z\" fill=\"currentColor\" stroke=\"none\"/></svg> Order on WhatsApp</button></div></div></article>",
-      "css": ".ds-card { overflow: hidden; background: var(--color-studio, #fff); color: var(--color-ink, #111214); border: 1px solid var(--color-line, #e4e4e0); border-radius: var(--radius, 8px); } .ds-card-photo { display: block; position: relative; width: 100%; padding: 0; border: 0; border-bottom: 1px solid var(--color-line, #e4e4e0); background: var(--warm-paper, #efeee9); cursor: pointer; } .ds-card-photo img { display: block; width: 100%; aspect-ratio: 1.64; object-fit: cover; } .ds-card-photo:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: -4px; } .ds-card-condition { position: absolute; top: 12px; left: 12px; padding: 5px 8px; border-radius: 4px; background: #fdfcf8; border: 1px solid #ded9cc; color: #564833; font: 650 11px/1.25 var(--font-body, Inter), sans-serif; } .ds-card-arrow { display: grid; place-items: center; position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; border: 1px solid var(--color-line, #e4e4e0); border-radius: 5px; background: var(--color-studio, #fff); color: var(--color-cobalt, #0f52ba); } .ds-card-photo:hover .ds-card-arrow { background: var(--color-cobalt, #0f52ba); border-color: var(--color-cobalt, #0f52ba); color: var(--color-studio, #fff); } .ds-card-body { padding: 15px; } .ds-card-body h3 { margin: 0; font: 700 clamp(19px, 1.8vw, 25px)/1.14 var(--font-display, \"Space Grotesk\"), sans-serif; letter-spacing: -.023em; } .ds-card-specs { min-height: 2.9em; margin-block: 7px 13px; color: var(--color-muted, #5a5f66); font: 11px/1.45 var(--font-technical, \"JetBrains Mono\"), monospace; font-variant-numeric: tabular-nums; } .ds-card-price-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 7px; padding-top: 10px; border-top: 1px solid var(--color-line, #e4e4e0); } .ds-card-price-row strong { font: 700 22px var(--font-technical, \"JetBrains Mono\"), monospace; font-variant-numeric: tabular-nums; letter-spacing: -.045em; white-space: nowrap; } .ds-card-link { display: inline-flex; align-items: center; gap: 5px; padding: 0; border: 0; background: transparent; color: var(--color-cobalt, #0f52ba); font: 650 13px var(--font-body, Inter), sans-serif; cursor: pointer; } .ds-card-link:hover { text-decoration: underline; } .ds-card-link:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } .ds-card-actions { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 11px; } .ds-card-order { flex: 1; } .ds-card-add { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; gap: 8px; padding: 9px 14px; border: 1px solid var(--control-line, #d5d6d2); border-radius: 6px; background: var(--color-studio, #fff); color: var(--color-ink, #111214); font: 650 13px/1.25 var(--font-body, Inter), sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .16s, border-color .16s, color .16s; } .ds-card-add svg { flex-shrink: 0; } .ds-card-add:hover { background: var(--color-canvas, #f7f7f5); border-color: #9fa6ad; } .ds-card-add:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-card-add { transition: none; } } .ds-card-order { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 44px; gap: 8px; padding: 9px 14px; border: 1px solid #d6e8da; border-radius: 6px; background: var(--green-tint, #ecf6ee); color: #176838; font: 650 13px/1.25 var(--font-body, Inter), sans-serif; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .16s, border-color .16s, color .16s; } .ds-card-order svg { flex-shrink: 0; } .ds-card-order:hover { background: #dceee0; border-color: #abcfb3; } .ds-card-order:focus-visible { outline: 2px solid var(--color-cobalt, #0f52ba); outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-card-order { transition: none; } } .ds-card-actions button { padding-inline: 8px; font-size: 12px; }"
+      "description": "Studio photo, save control, compact specifications, PKR price and quick-add circle.",
+      "html": "<article class=\"ds-product\"><div class=\"ds-product-stage\"><button type=\"button\" class=\"ds-product-photo\" aria-label=\"View specs for ASUS ROG Zephyrus G14\"><img src=\"data:image/webp;base64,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\" alt=\"ASUS ROG Zephyrus G14 studio reference\"></button><button type=\"button\" class=\"ds-product-heart\" aria-label=\"Save ASUS ROG Zephyrus G14\" aria-pressed=\"false\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z\"/></svg></button></div><div class=\"ds-product-body\"><h3><button type=\"button\">ASUS ROG Zephyrus G14</button></h3><p>AMD Ryzen 9 8945HS · 16GB RAM · 1TB SSD</p><div class=\"ds-product-bottom\"><strong>Rs 389,500</strong><button class=\"ds-product-add\" type=\"button\" aria-label=\"Add ASUS ROG Zephyrus G14 to cart\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M12 5v14\"/></svg></button></div></div></article>",
+      "css": ".ds-product { max-width: 320px; display: flex; flex-direction: column; padding: clamp(6px, .95vw, 14px); background: var(--paper, #FFFFFF); color: var(--ink, #0A0A0B); border: 1px solid #DDDFE3; border-radius: var(--radius, 16px); font: 1rem Plus Jakarta Sans Variable, sans-serif; } .ds-product-stage { position: relative; aspect-ratio: 1.38; overflow: hidden; background: var(--studio, #F3F4F6); border-radius: 10px; } .ds-product button { color: inherit; cursor: pointer; } .ds-product-photo { display: block; width: 100%; height: 100%; border: 0; background: transparent; padding: 0; } .ds-product-photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: scale .28s ease; } .ds-product-photo:hover img { scale: 1.035; } .ds-product-heart { position: absolute; top: 3px; right: 3px; width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: var(--studio, #F3F4F6); } .ds-product-heart:hover { background: var(--paper, #FFFFFF); } .ds-product-heart[aria-pressed=\"true\"] { background: var(--lime, #C6F806); } .ds-product-heart[aria-pressed=\"true\"] svg { fill: currentColor; } .ds-product-body { padding: .48rem .28rem .1rem; } .ds-product-body h3 { margin: 0; font-size: clamp(.92rem, 1.62vw, 1.36rem); line-height: 1.16; font-weight: 800; letter-spacing: -.04em; } .ds-product-body h3 button { font: inherit; letter-spacing: inherit; border: 0; padding: 0; background: transparent; text-align: left; } .ds-product-body h3 button:hover { text-decoration: underline; } .ds-product-body p { margin: .32rem 0 .58rem; color: #303036; font-size: clamp(.69rem, 1.14vw, .96rem); line-height: 1.35; letter-spacing: -.025em; } .ds-product-bottom { display: flex; justify-content: space-between; align-items: end; gap: 5px; } .ds-product-bottom strong { font-weight: 800; font-size: clamp(1.12rem, 2.14vw, 1.85rem); letter-spacing: -.045em; line-height: 1.25; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-product-add { display: grid; place-items: center; color: var(--ink, #0A0A0B); flex: none; width: clamp(31px, 3.2vw, 44px); aspect-ratio: 1; padding: 0; border: 0; border-radius: 50%; background: var(--lime, #C6F806); cursor: pointer; } .ds-product-add:hover:enabled { background: var(--lime-hover, #B4E600); } .ds-product button:focus-visible { outline: 2px solid #455C00; outline-offset: 3px; } .ds-product .ds-product-photo:focus-visible { outline: 2px solid #455C00; outline-offset: -3px; } @media (max-width: 420px) { .ds-product-add svg { width: 19px; } .ds-product-bottom strong { font-size: 1.05rem; } } @media (prefers-reduced-motion: reduce) { .ds-product-photo img { transition: none; } }"
     },
     {
-      "name": "Trust Strip",
+      "name": "Trust strip",
       "kind": "custom",
       "refersTo": "trust-strip",
-      "description": "Icon-led purchase assurances with short explanations divided by hairlines.",
-      "html": "<ul class=\"ds-trust\"><li><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Z\"/><path d=\"m9 12 2 2 4-4\"/></svg><div><strong>15-Day Checking Warranty</strong><span>Time to test your laptop</span></div></li><li><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"6\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"m16 10 5-3v10l-5-3\"/></svg><div><strong>Exact-Unit Video</strong><span>See your unit on WhatsApp</span></div></li><li><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 3v5m6-5v5M6 8h12v2a6 6 0 0 1-6 6v5\"/></svg><div><strong>Original Charger</strong><span>Included with every laptop</span></div></li><li><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M1 3h15v13H1zM16 8h4l3 3v5h-7\"/><circle cx=\"5.5\" cy=\"18\" r=\"2\"/><circle cx=\"18.5\" cy=\"18\" r=\"2\"/></svg><div><strong>Nationwide Delivery</strong><span>2–3 days across Pakistan</span></div></li></ul>",
-      "css": ".ds-trust { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border: 1px solid var(--color-line, #e4e4e0); border-radius: var(--radius, 8px); background: var(--color-studio, #fff); color: var(--color-ink, #111214); font-family: var(--font-body, Inter), sans-serif; } .ds-trust li { display: flex; align-items: center; gap: 11px; min-height: 77px; padding: 13px 11px; box-sizing: border-box; } .ds-trust li:nth-child(even) { border-left: 1px solid var(--color-line, #e4e4e0); } .ds-trust li:nth-child(n+3) { border-top: 1px solid var(--color-line, #e4e4e0); } .ds-trust svg { flex: none; color: var(--color-cobalt, #0f52ba); } .ds-trust strong, .ds-trust span { display: block; } .ds-trust strong { font-size: 13px; font-weight: 660; line-height: 1.35; } .ds-trust span { margin-top: 3px; color: var(--color-muted, #5a5f66); font-size: 12px; line-height: 1.35; }"
+      "description": "Pale lime band for delivery, warranty, exact-unit video and support.",
+      "html": "<ul class=\"ds-trust\"><li><svg width=\"32\" height=\"32\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 18H9m10 0h2a1 1 0 0 0 1-1v-4l-3-4h-5m-9 9H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v12\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/><circle cx=\"17\" cy=\"18\" r=\"2\"/></svg><div><strong>Nationwide Delivery</strong><span>2–3 days across Pakistan</span></div></li><li><svg width=\"32\" height=\"32\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 13c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V5l8-3 8 3zM9 12l2 2 4-4\"/></svg><div><strong>15-Day Warranty</strong><span>Checking warranty</span></div></li><li><svg width=\"32\" height=\"32\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"2\" y=\"6\" width=\"14\" height=\"12\" rx=\"2\"/><path d=\"m16 10 6-3v10l-6-3\"/></svg><div><strong>Exact-Unit Video</strong><span>WhatsApp video before dispatch</span></div></li><li><svg width=\"32\" height=\"32\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 14v-3a9 9 0 0 1 18 0v3M3 14h4v7H5a2 2 0 0 1-2-2zm18 0h-4v7h2a2 2 0 0 0 2-2z\"/></svg><div><strong>WhatsApp Support</strong><span>0300 1753807</span></div></li></ul>",
+      "css": ".ds-trust { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); color: var(--ink, #0A0A0B); background: var(--pale, #EFFDD4); margin: 0; padding: .8rem 0; border-radius: 13px; font-family: Plus Jakarta Sans Variable, sans-serif; } .ds-trust li { display: flex; align-items: center; justify-content: center; gap: clamp(.45rem, 1.45vw, 1.4rem); min-width: 0; padding: 0 .65rem; } .ds-trust li + li { border-inline-start: 1px solid #bac5a5; } .ds-trust svg { width: clamp(24px, 3.15vw, 39px); height: auto; flex: none; } .ds-trust strong { display: block; font-size: clamp(.76rem, 1.37vw, 1.09rem); line-height: 1.25; letter-spacing: -.025em; font-weight: 800; } .ds-trust span { display: block; font-size: clamp(.64rem, .95vw, .83rem); line-height: 1.38; color: #394523; margin-top: 2px; } @media (max-width: 720px) { .ds-trust { grid-template-columns: 1fr 1fr; padding: 0; } .ds-trust li { min-height: 57px; padding: .46rem .6rem; justify-content: start; } .ds-trust li:nth-child(3) { border-inline-start: 0; } .ds-trust li:nth-child(n + 3) { border-top: 1px solid #cbd7b6; } }"
+    },
+    {
+      "name": "Admin navigation item",
+      "kind": "nav",
+      "refersTo": "admin-nav-active",
+      "description": "The active workspace section has a lime background and black icon.",
+      "html": "<nav class=\"ds-admin-nav\" aria-label=\"Admin navigation\"><button type=\"button\" aria-current=\"page\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Zm0 18v-9m-8-4.5 8 4.5 8-4.5m-12-2.25 8 4.5\"/></svg> Products</button></nav>",
+      "css": ".ds-admin-nav { max-width: 230px; } .ds-admin-nav button { width: 100%; display: flex; align-items: center; gap: .55rem; border: 0; border-radius: 9px; padding: .69rem .65rem; background: transparent; color: var(--ink, #0A0A0B); text-align: left; font: 750 .87rem Plus Jakarta Sans Variable, sans-serif; cursor: pointer; } .ds-admin-nav button:hover { background: var(--studio, #F3F4F6); } .ds-admin-nav button[aria-current=\"page\"] { background: var(--lime, #C6F806); } .ds-admin-nav button:focus-visible { outline: 2px solid #455C00; outline-offset: 3px; }"
     }
   ],
   "narrative": {
-    "northStar": "Architectural Hardware Studio",
-    "overview": "An alabaster canvas and studio photography frame the hardware. The display type gives the lead message scale, then aligned specifications, condition labels, and prices make the catalog easy to compare.\n\nFine borders give the page structure. Signal cobalt identifies controls and active states. Emerald belongs to WhatsApp, from the compact storefront actions to the full-width order button in the cart.",
+    "northStar": "Volt showroom",
+    "overview": "LaptopWave follows the supplied Volt reference with pure white surfaces, tightly tracked black type and electric-lime actions. Laptops are the largest visual elements. Keep the merchandising compact enough that buyers can scan product names, specifications and PKR prices together.\n\nThe shop workspace uses the same typography, palette and controls. Tables, filters and active navigation support daily inventory and order work with a sparse layout.",
     "keyCharacteristics": [
-      "Restrained light palette with warm image stages and white panels.",
-      "Geometric headings paired with monospaced hardware details and tabular prices.",
-      "Hairline dividers that connect catalog, trust, and detail surfaces.",
-      "Right-edge drawers with stationary headers and action rows around scrollable content."
+      "Oversized, tightly tracked headings and compact supporting copy.",
+      "Cool gray image stages with crisp laptop silhouettes.",
+      "Electric-lime action pills and circular quick-add controls.",
+      "Flat panels and hairline dividers across the storefront and admin."
     ],
-    "rules": [
-      {
-        "name": "The WhatsApp Color Rule",
-        "body": "Use emerald for WhatsApp actions. Keep browsing, selection, and keyboard focus cobalt.",
-        "section": "colors"
-      },
-      {
-        "name": "The Comparison Rule",
-        "body": "Keep model names in display type and repeat the same technical typography for comparable specs and PKR prices across the catalog.",
-        "section": "typography"
-      },
-      {
-        "name": "The Flat Surface Rule",
-        "body": "Use hairlines at rest and reserve shadows for the navigation disclosure and active drawer.",
-        "section": "elevation"
-      }
-    ],
+    "rules": [],
     "dos": [
-      "Do use the supplied studio photographs with warm staging and clear condition labels.",
-      "Do align comparable specs and prices in JetBrains Mono with tabular numerals.",
-      "Do preserve visible focus and put sticky or persistent actions outside scrolling drawer content."
+      "Do use electric lime for the brand mark, primary actions and selected controls, and pale lime for trust and success surfaces.",
+      "Do pair the bottom-right quick-add circle with a readable PKR price on every product card.",
+      "Do preserve the catalog's clear photo, name, specs and price hierarchy as grids collapse.",
+      "Do carry the storefront's white, black and lime palette into the admin workspace."
     ],
     "donts": [
-      "Don't use purple or indigo gradients or a dark treatment for the storefront.",
-      "Don't apply emerald to generic filters or non-WhatsApp actions.",
-      "Don't add resting shadows to catalog cards or trust panels."
+      "Don't introduce beige surfaces or blue accents into the interface palette.",
+      "Don't apply decorative shadows to resting cards or admin tables."
     ]
   }
 }

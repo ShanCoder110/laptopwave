@@ -1,150 +1,164 @@
 "use client";
 
-import Image from "next/image";
-import { ArrowRight, Minus, PackageCheck, Plus, ShoppingBag, Video, X } from "lucide-react";
-import { type ReactNode, useEffect, useRef } from "react";
-import { type Laptop, phone, pkr, productChat } from "../lib/catalog";
-import { cartItems, changeQuantity, orderLink } from "../lib/cart";
+import { ArrowLeft, ArrowRight, GitCompareArrows, Minus, Plus, ShoppingBag, Trash2, Video } from "lucide-react";
+import { type FormEvent, useRef, useState } from "react";
+import { type Laptop, type OrderItem, phone, pkr, productChat } from "../lib/catalog";
+import { type CartItem, changeQuantity, clearPurchased, orderLink } from "../lib/cart";
 import { ChatLink, WhatsAppIcon } from "./identity";
+import { Dialog } from "./dialog";
+import { ProductImage } from "./product-image";
 
-function Drawer({ title, onClose, children, footer }: {
-  title: string;
-  onClose: () => void;
-  children: ReactNode;
-  footer?: ReactNode;
+const comparison: [string, (product: Laptop) => string][] = [
+  ["CPU", (p) => p.cpu], ["RAM", (p) => p.ram], ["SSD", (p) => p.storage],
+  ["GPU", (p) => p.gpu], ["Display", (p) => p.display], ["Battery health", (p) => p.battery_health],
+  ["Condition", (p) => p.condition], ["Warranty", (p) => p.warranty], ["PKR Price", (p) => pkr(p.price_pkr)],
+];
+
+export function ProductDrawer({ laptop, onClose, onAdd, onCompare, comparing }: {
+  laptop: Laptop; onClose: () => void; onAdd: (laptop: Laptop) => void; onCompare: () => void; comparing: boolean;
 }) {
-  const ref = useRef<HTMLDialogElement>(null);
-
-  useEffect(() => {
-    const dialog = ref.current;
-    if (!dialog) return;
-    const previousFocus = document.activeElement;
-    dialog.showModal();
-    document.documentElement.classList.add("drawer-open");
-    return () => {
-      dialog.close();
-      document.documentElement.classList.remove("drawer-open");
-      if (previousFocus instanceof HTMLElement && previousFocus.isConnected) previousFocus.focus();
-    };
-  }, []);
-
   return (
-    <dialog
-      className="drawer"
-      ref={ref}
-      aria-labelledby="drawer-title"
-      onCancel={(event) => { event.preventDefault(); onClose(); }}
-      onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}
-    >
-      <div className="drawer-inner">
-        <div className="drawer-header">
-          <h2 id="drawer-title">{title}</h2>
-          <button className="icon-button" type="button" onClick={onClose} aria-label="Close drawer"><X size={21} /></button>
-        </div>
-        <div className="drawer-content">{children}</div>
-        {footer && <div className="drawer-footer">{footer}</div>}
-      </div>
-    </dialog>
-  );
-}
-
-export function ProductDrawer({ laptop, onClose, onAdd }: {
-  laptop: Laptop;
-  onClose: () => void;
-  onAdd: (laptop: Laptop) => void;
-}) {
-  const specs = [
-    ["Processor", laptop.processor],
-    ["RAM", laptop.ram],
-    ["Storage", laptop.storage],
-    ["Display", laptop.display],
-    ["Graphics", laptop.graphics],
-    ["Battery health (%)", laptop.condition === "Box-Pack New" ? "Check after unboxing" : "Request exact-unit reading"],
-    ["Condition grade", laptop.condition],
-    ["Original charger", "Included"],
-    ["Checking warranty", "15 days"],
-    ["Stock status", "Confirm availability"],
-  ];
-
-  return (
-    <Drawer
-      title="Laptop specifications"
-      onClose={onClose}
-      footer={
-        <div className="detail-actions">
-          <ChatLink href={productChat(laptop, true)} className="button button-outline video-action"><Video size={18} /> Request Exact-Unit Video on WhatsApp</ChatLink>
-          <ChatLink href={productChat(laptop)} className="button button-green"><WhatsAppIcon /> Order on WhatsApp</ChatLink>
-          <button type="button" className="button button-primary" onClick={() => onAdd(laptop)}><ShoppingBag size={17} /> Add to Cart</button>
-        </div>
-      }
-    >
-      <figure className="detail-photo">
-        <Image src={laptop.image} alt={`${laptop.brand} laptop studio reference`} width={1152} height={864} />
-        <figcaption>Studio reference</figcaption>
-      </figure>
-      <div className="detail-heading">
-        <span className={`condition ${laptop.condition === "Box-Pack New" ? "condition-new" : ""}`}>{laptop.condition}</span>
-        <h3>{laptop.name}</h3>
-        <p className="price">{pkr(laptop.price)}</p>
-      </div>
-      <dl className="telemetry">
-        {specs.map(([label, value]) => (
-          <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
-        ))}
+    <Dialog title={laptop.name} onClose={onClose} footer={
+      <>
+        <button className="button button-primary" disabled={!laptop.in_stock} onClick={() => onAdd(laptop)}><ShoppingBag size={18} />{laptop.in_stock ? "Add to Cart" : "Out of stock"}</button>
+        <ChatLink className="button button-outline" href={productChat(laptop)}><WhatsAppIcon />Order on WhatsApp ({phone})</ChatLink>
+      </>
+    }>
+      <div className="detail-photo"><ProductImage src={laptop.image_url} category={laptop.category} alt={`${laptop.name} studio reference`} sizes="520px" /></div>
+      <p className="detail-price">{pkr(laptop.price_pkr)}</p>
+      {laptop.description && <p className="muted">{laptop.description}</p>}
+      <dl className="detail-specs">
+        {comparison.slice(0, -1).map(([label, get]) => <div key={label}><dt>{label}</dt><dd>{get(laptop)}</dd></div>)}
+        <div><dt>Original charger</dt><dd>{laptop.charger_included ? "Included" : "Ask the shop"}</dd></div>
       </dl>
-    </Drawer>
+      <div className="detail-actions">
+        <button className="button button-outline" onClick={onCompare}><GitCompareArrows size={17} />{comparing ? "View comparison" : "Add to Compare"}</button>
+        <ChatLink className="button button-outline" href={productChat(laptop, true)}><Video size={17} />Request Exact-Unit Video on WhatsApp</ChatLink>
+      </div>
+    </Dialog>
   );
 }
 
-export function CartDrawer({ items, onClose }: {
-  items: ReturnType<typeof cartItems>;
-  onClose: () => void;
+export function CompareDrawer({ laptops, ids, onChange, onClose }: {
+  laptops: Laptop[]; ids: string[]; onChange: (ids: string[]) => void; onClose: () => void;
 }) {
-  const subtotal = items.reduce((total, { laptop, quantity }) => total + laptop.price * quantity, 0);
+  const slots = Math.min(3, Math.max(2, ids.length + (ids.length === 2 ? 1 : 0)));
+  const picked = Array.from({ length: slots }, (_, index) => laptops.find(({ id }) => id === ids[index]));
+  function select(index: number, id: string) {
+    const next = [...ids];
+    next[index] = id;
+    onChange(next);
+  }
+  return (
+    <Dialog title="Compare laptops" onClose={onClose} wide>
+      <p className="muted compare-intro">Choose two or three laptops to compare their specs and prices.</p>
+      <div className="table-scroll compare-table" role="region" aria-label="Laptop comparison" tabIndex={0}>
+        <table>
+          <thead><tr><th scope="col">Specification</th>{picked.map((product, index) => (
+            <th scope="col" key={index}>
+              <select aria-label={`Laptop ${index + 1}`} value={product?.id ?? ""} onChange={(event) => select(index, event.target.value)}>
+                <option value="">{index === 2 ? "Add a third laptop" : "Select a laptop"}</option>
+                {laptops.map((laptop) => <option key={laptop.id} value={laptop.id} disabled={ids.includes(laptop.id) && laptop.id !== product?.id}>{laptop.name}</option>)}
+              </select>
+              {product && <div className="compare-photo"><ProductImage src={product.image_url} category={product.category} sizes="240px" /></div>}
+            </th>
+          ))}</tr></thead>
+          <tbody>{comparison.map(([label, get]) => (
+            <tr key={label}><th scope="row">{label}</th>{picked.map((product, index) => <td key={index}>{product ? get(product) : "—"}</td>)}</tr>
+          ))}</tbody>
+        </table>
+      </div>
+    </Dialog>
+  );
+}
+
+export function CartDrawer({ items, onClose }: { items: CartItem[]; onClose: () => void }) {
+  const [step, setStep] = useState<"cart" | "checkout" | "done">("cart");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [saved, setSaved] = useState<{ number: string; link: string }>();
+  const checkoutId = useRef("");
+  const total = items.reduce((sum, { laptop, quantity }) => sum + laptop.price_pkr * quantity, 0);
+  const lines = items.map(({ laptop, quantity }) => ({ product_id: laptop.id, name: laptop.name, quantity, unit_price_pkr: laptop.price_pkr }));
+  const available = items.length > 0 && items.every(({ laptop }) => laptop.in_stock);
+
+  async function checkout(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (busy || !available) return;
+    const customer = Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>;
+    const chat = window.open("about:blank", "_blank");
+    if (chat) chat.opener = null;
+    setBusy(true);
+    setError("");
+    try {
+      checkoutId.current ||= globalThis.crypto.randomUUID();
+      const response = await fetch("/api/orders", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ ...customer, checkout_id: checkoutId.current, items: lines }),
+      });
+      const result = await response.json() as { error?: string; order_number: string; items: OrderItem[]; total_pkr: number };
+      if (!response.ok) throw new Error(result.error ?? "Could not save the order. Please try again.");
+      const link = orderLink(result.items, result.total_pkr, [
+        `Order ${result.order_number}`, `Name: ${customer.customer_name}`, `Phone: ${customer.customer_phone}`,
+        `City: ${customer.customer_city}`, `Address: ${customer.customer_address}`,
+      ]);
+      clearPurchased(items);
+      setSaved({ number: result.order_number, link });
+      setStep("done");
+      if (chat) chat.location.replace(link);
+    } catch (error) {
+      chat?.close();
+      setError(error instanceof Error ? error.message : "Could not save the order. Please try again.");
+    } finally {
+      setBusy(false);
+    }
+  }
 
   return (
-    <Drawer
-      title="Your cart"
-      onClose={onClose}
-      footer={items.length > 0 && (
-        <>
-          <div className="cart-subtotal"><span>Subtotal</span><strong className="price">{pkr(subtotal)}</strong></div>
-          <p className="courier-note"><PackageCheck size={19} /> Nationwide courier in 2–3 days after dispatch. Charges confirmed on WhatsApp.</p>
-          <ChatLink className="button button-green full-order" href={orderLink(items, subtotal)}>
-            <WhatsAppIcon /><span>Send Full Order on WhatsApp <span className="whitespace-nowrap">({phone})</span></span>
-          </ChatLink>
-        </>
-      )}
-    >
-      {items.length > 0 ? (
-        <ul className="cart-list">
-          {items.map(({ laptop, quantity }) => (
-            <li className="cart-row" key={laptop.id}>
-              <Image src={laptop.image} alt="" width={96} height={72} />
-              <div className="cart-row-info">
-                <h3>{laptop.name}</h3>
-                <p className="technical">{laptop.ram} · {laptop.storage}</p>
-                <p className="price">{pkr(laptop.price * quantity)}</p>
-                <div className="cart-row-controls">
-                  <div className="quantity" role="group" aria-label={`Quantity for ${laptop.name}`}>
-                    <button type="button" aria-label={`Decrease quantity of ${laptop.name}`} disabled={quantity === 1} onClick={() => changeQuantity(laptop.id, -1)}><Minus size={15} /></button>
-                    <output aria-label="Quantity">{quantity}</output>
-                    <button type="button" aria-label={`Increase quantity of ${laptop.name}`} disabled={quantity === 99} onClick={() => changeQuantity(laptop.id, 1)}><Plus size={15} /></button>
-                  </div>
-                  <button className="remove-button" type="button" aria-label={`Remove ${laptop.name}`} onClick={() => changeQuantity(laptop.id, "remove")}>Remove</button>
-                </div>
-              </div>
-            </li>
-          ))}
-        </ul>
-      ) : (
-        <div className="empty-state">
-          <ShoppingBag size={35} strokeWidth={1.5} />
-          <h3>Your cart is empty</h3>
-          <p>Add a laptop to send your order to the shop.</p>
-          <a href="#catalog" className="button button-primary" onClick={onClose}>Browse laptops <ArrowRight size={17} /></a>
-        </div>
-      )}
-    </Drawer>
+    <Dialog title={step === "cart" ? "Your cart" : step === "checkout" ? "Quick checkout" : "Order saved"} onClose={() => { if (!busy) onClose(); }}
+      footer={step === "cart" && items.length > 0 ? <>
+        <div className="subtotal"><span>Subtotal</span><strong>{pkr(total)}</strong></div>
+        <button className="button button-primary" disabled={!available} onClick={() => setStep("checkout")}>Quick checkout <ArrowRight size={18} /></button>
+        {available && <ChatLink className="button button-outline" href={orderLink(lines, total)}><WhatsAppIcon />Message cart on WhatsApp</ChatLink>}
+      </> : undefined}>
+      {step === "cart" && (items.length ? <ul className="cart-items">{items.map(({ laptop, quantity }) => (
+        <li key={laptop.id}>
+          <div className="cart-photo"><ProductImage src={laptop.image_url} category={laptop.category} sizes="90px" /></div>
+          <div><strong>{laptop.name}</strong><p>{laptop.in_stock ? pkr(laptop.price_pkr * quantity) : "Out of stock"}</p>
+            <div className="quantity">
+              <button type="button" aria-label={`Decrease quantity for ${laptop.name}`} onClick={() => changeQuantity(laptop, -1)}><Minus size={15} /></button>
+              <output aria-label="Quantity">{quantity}</output>
+              <button type="button" disabled={quantity >= 99 || !laptop.in_stock} aria-label={`Increase quantity for ${laptop.name}`} onClick={() => changeQuantity(laptop, 1)}><Plus size={15} /></button>
+            </div>
+          </div>
+          <button className="icon-button" aria-label={`Remove ${laptop.name}`} onClick={() => changeQuantity(laptop, "remove")}><Trash2 size={17} /></button>
+        </li>
+      ))}</ul> : <div className="empty-state"><ShoppingBag size={30} /><h3>Your cart is empty</h3><button className="button button-primary" onClick={onClose}>Keep shopping</button></div>)}
+      {step === "checkout" && <form className="stack-form" onSubmit={checkout}>
+        <button className="text-link" type="button" disabled={busy} onClick={() => setStep("cart")}><ArrowLeft size={16} />Back to cart</button>
+        <label>Name<input name="customer_name" autoComplete="name" maxLength={120} required /></label>
+        <label>Phone<input name="customer_phone" type="tel" autoComplete="tel" maxLength={25} required /></label>
+        <label>City<input name="customer_city" autoComplete="address-level2" maxLength={100} required /></label>
+        <label>Address<textarea name="customer_address" autoComplete="street-address" maxLength={300} rows={3} required /></label>
+        <div className="subtotal"><span>Subtotal</span><strong>{pkr(total)}</strong></div>
+        {error && <p className="error" role="alert">{error}</p>}
+        <button className="button button-primary" disabled={busy || !available}><WhatsAppIcon />{busy ? "Saving order…" : "Save order & open WhatsApp"}</button>
+      </form>}
+      {step === "done" && saved && <div className="stack-form"><p>Order <strong>{saved.number}</strong> has been saved. Send your WhatsApp message to confirm delivery with Shan Electronics.</p><ChatLink className="button button-primary" href={saved.link}><WhatsAppIcon />Continue on WhatsApp</ChatLink></div>}
+    </Dialog>
   );
+}
+
+export function WishlistDrawer({ laptops, onClose, onView, onRemove }: {
+  laptops: Laptop[]; onClose: () => void; onView: (laptop: Laptop) => void; onRemove: (id: string) => void;
+}) {
+  return <Dialog title="Saved laptops" onClose={onClose}>
+    {laptops.length ? <ul className="cart-items">{laptops.map((laptop) => (
+      <li key={laptop.id}>
+        <button className="cart-photo" onClick={() => onView(laptop)} aria-label={`View ${laptop.name}`}><ProductImage src={laptop.image_url} category={laptop.category} sizes="90px" /></button>
+        <div><button className="text-link" onClick={() => onView(laptop)}>{laptop.name}</button><p>{pkr(laptop.price_pkr)}</p></div>
+        <button className="icon-button" aria-label={`Remove ${laptop.name} from wishlist`} onClick={() => onRemove(laptop.id)}><Trash2 size={17} /></button>
+      </li>
+    ))}</ul> : <p>Tap the heart on a laptop to save it here.</p>}
+  </Dialog>;
 }

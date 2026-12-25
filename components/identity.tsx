@@ -1,17 +1,17 @@
 import type { ComponentProps } from "react";
+import Link from "next/link";
 import { shopChat } from "../lib/catalog";
 
 export function WaveMark() {
   return (
     <svg className="wave-mark" viewBox="0 0 36 36" aria-hidden="true">
-      <rect width="36" height="36" rx="7" fill="currentColor" />
-      <path d="m7 19 5-6 5 9 5-9 4 6h3" fill="none" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path fill="currentColor" d="M23.8 1.5 5 20.8h12.1l-5 13.7 18.9-20H19.2l4.6-13Z" />
     </svg>
   );
 }
 
 export function Wordmark() {
-  return <a className="wordmark" href="#top"><WaveMark /><span>LaptopWave</span></a>;
+  return <Link className="wordmark" href="/"><WaveMark /><span>LaptopWave</span></Link>;
 }
 
 export function WhatsAppIcon({ size = 18 }: { size?: number }) {

@@ -1,236 +1,219 @@
 ---
 name: LaptopWave
-description: A light architectural hardware studio for comparing laptops in Pakistan.
+description: A white laptop showroom with electric-lime controls and a matching shop workspace.
 colors:
-  cobalt: "#0f52ba"
-  cobalt-hover: "#0b438f"
-  blue-tint: "#eaf1fc"
-  emerald: "#15803d"
-  emerald-hover: "#116832"
-  emerald-ink: "#176838"
-  green-tint: "#ecf6ee"
-  canvas: "#f7f7f5"
-  studio: "#fff"
-  ink: "#111214"
-  muted: "#5a5f66"
-  line: "#e4e4e0"
-  warm-paper: "#efeee9"
-  control-line: "#d5d6d2"
-  imported-paper: "#fdfcf8"
-  imported-ink: "#564833"
-  new-paper: "#edf5ff"
-  new-ink: "#204f86"
+  paper: "#FFFFFF"
+  ink: "#0A0A0B"
+  muted: "#52525B"
+  studio: "#F3F4F6"
+  line: "#E5E7EB"
+  lime: "#C6F806"
+  lime-hover: "#B4E600"
+  pale: "#EFFDD4"
+  focus: "#455C00"
+  field-line: "#81848E"
+  card-line: "#DDDFE3"
+  error: "#A02021"
 typography:
   display:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontWeight: 700
-    lineHeight: 0.99
-    letterSpacing: "-0.038em"
+    fontFamily: "Plus Jakarta Sans Variable, sans-serif"
+    fontSize: "clamp(3.3rem, 7.05vw, 6rem)"
+    fontWeight: 800
+    lineHeight: 0.92
+    letterSpacing: "-0.056em"
   headline:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontWeight: 700
-    lineHeight: 1.06
-    letterSpacing: "-0.038em"
+    fontFamily: "Plus Jakarta Sans Variable, sans-serif"
+    fontSize: "clamp(1.8rem, 2.93vw, 2.8rem)"
+    fontWeight: 800
+    lineHeight: 1.08
+    letterSpacing: "-0.04em"
   title:
-    fontFamily: "Space Grotesk, sans-serif"
-    fontWeight: 700
-    lineHeight: 1.14
-    letterSpacing: "-0.023em"
+    fontFamily: "Plus Jakarta Sans Variable, sans-serif"
+    fontSize: "clamp(.92rem, 1.62vw, 1.36rem)"
+    fontWeight: 800
+    lineHeight: 1.16
+    letterSpacing: "-0.04em"
   body:
-    fontFamily: "Inter, sans-serif"
-    fontSize: "15px"
+    fontFamily: "Plus Jakarta Sans Variable, sans-serif"
     lineHeight: 1.55
   action:
-    fontFamily: "Inter, sans-serif"
-    fontSize: "13px"
-    fontWeight: 650
-    lineHeight: 1.25
+    fontFamily: "Plus Jakarta Sans Variable, sans-serif"
+    fontWeight: 800
+    lineHeight: 1.2
   label:
-    fontFamily: "Inter, sans-serif"
-    fontSize: "11px"
-    fontWeight: 650
-    lineHeight: 1.25
-  technical:
-    fontFamily: "JetBrains Mono, monospace"
-    fontSize: "11px"
-    lineHeight: 1.45
+    fontFamily: "Plus Jakarta Sans Variable, sans-serif"
+    fontSize: ".82rem"
+    fontWeight: 750
   price:
-    fontFamily: "JetBrains Mono, monospace"
-    fontSize: "22px"
-    fontWeight: 700
+    fontFamily: "Plus Jakarta Sans Variable, sans-serif"
+    fontSize: "clamp(1.12rem, 2.14vw, 1.85rem)"
+    fontWeight: 800
+    lineHeight: 1.25
     letterSpacing: "-0.045em"
 rounded:
-  badge: "4px"
-  field: "5px"
-  button: "6px"
-  surface: "8px"
+  field: "9px"
+  stage: "10px"
+  table: "12px"
+  tile: "13px"
+  banner: "14px"
+  panel: "16px"
+  pill: "999px"
+  circle: "50%"
 spacing:
-  control-gap: "8px"
-  card-inset: "15px"
-  mobile-gutter: "16px"
-  desktop-card-gap: "17px"
-  section-gap: "28px"
-  medium-gutter: "32px"
-  desktop-gutter: "56px"
+  gutter: "clamp(16px, 1.85vw, 32px)"
+  grid-gap: "clamp(9px, 1vw, 18px)"
+  card-inset: "clamp(6px, .95vw, 14px)"
+  section-gap: "clamp(20px, 2.35vw, 38px)"
+  filter-inset: "1rem"
 components:
   button-primary:
-    backgroundColor: "{colors.cobalt}"
-    textColor: "{colors.studio}"
+    backgroundColor: "{colors.lime}"
+    textColor: "{colors.ink}"
     typography: "{typography.action}"
-    rounded: "{rounded.button}"
-    padding: "9px 14px"
+    rounded: "{rounded.pill}"
+    padding: ".65em 1.16em"
   button-primary-hover:
-    backgroundColor: "{colors.cobalt-hover}"
+    backgroundColor: "{colors.lime-hover}"
   button-outline:
-    backgroundColor: "{colors.studio}"
+    backgroundColor: "{colors.paper}"
     textColor: "{colors.ink}"
     typography: "{typography.action}"
-    rounded: "{rounded.button}"
-    padding: "9px 14px"
-  button-whatsapp:
-    backgroundColor: "{colors.emerald}"
-    textColor: "{colors.studio}"
-    typography: "{typography.action}"
-    rounded: "{rounded.button}"
-    padding: "9px 14px"
-  button-whatsapp-hover:
-    backgroundColor: "{colors.emerald-hover}"
-  button-whatsapp-soft:
-    backgroundColor: "{colors.green-tint}"
-    textColor: "{colors.emerald-ink}"
-    typography: "{typography.action}"
-    rounded: "{rounded.button}"
-    padding: "9px 14px"
+    rounded: "{rounded.pill}"
+    padding: ".65em 1.16em"
+  button-outline-hover:
+    backgroundColor: "{colors.studio}"
+  quick-add:
+    backgroundColor: "{colors.lime}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.circle}"
+    width: "clamp(31px, 3.2vw, 44px)"
+  quick-add-hover:
+    backgroundColor: "{colors.lime-hover}"
   search-field:
+    backgroundColor: "{colors.studio}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pill}"
+    width: "clamp(152px, 21vw, 330px)"
+  form-field:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
     rounded: "{rounded.field}"
-    padding: "6px 9px"
+    padding: ".54rem .56rem"
   navigation:
-    backgroundColor: "{colors.studio}"
+    backgroundColor: "{colors.paper}"
     textColor: "{colors.ink}"
-  category-selected:
-    backgroundColor: "{colors.blue-tint}"
-    textColor: "{colors.cobalt}"
-    rounded: "{rounded.field}"
-    padding: "6px 13px"
-  condition-imported:
-    backgroundColor: "{colors.imported-paper}"
-    textColor: "{colors.imported-ink}"
-    typography: "{typography.label}"
-    rounded: "{rounded.badge}"
-    padding: "5px 8px"
-  condition-new:
-    backgroundColor: "{colors.new-paper}"
-    textColor: "{colors.new-ink}"
-    typography: "{typography.label}"
-    rounded: "{rounded.badge}"
-    padding: "5px 8px"
   product-card:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.panel}"
+    padding: "{spacing.card-inset}"
+  product-stage:
     backgroundColor: "{colors.studio}"
-    rounded: "{rounded.surface}"
-  trust-strip:
-    backgroundColor: "{colors.studio}"
-    rounded: "{rounded.surface}"
-  drawer:
+    rounded: "{rounded.stage}"
+  category-tile:
     backgroundColor: "{colors.studio}"
     textColor: "{colors.ink}"
+    rounded: "{rounded.tile}"
+  trust-strip:
+    backgroundColor: "{colors.pale}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.tile}"
+  admin-nav-active:
+    backgroundColor: "{colors.lime}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.field}"
+    padding: ".69rem .65rem"
+  admin-kpi:
+    backgroundColor: "{colors.studio}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.panel}"
+    padding: "1.05rem"
 ---
+
 # Design System: LaptopWave
 
 ## Overview
 
-**Creative North Star: "Architectural Hardware Studio"**
+**Creative North Star** — “Volt showroom”
 
-An alabaster canvas and studio photography frame the hardware. The display type gives the lead message scale, then aligned specifications, condition labels, and prices make the catalog easy to compare.
+LaptopWave follows the supplied Volt reference with pure white surfaces, tightly tracked black type and electric-lime actions. Laptops are the largest visual elements. Keep the merchandising compact enough that buyers can scan product names, specifications and PKR prices together.
 
-Fine borders give the page structure. Signal cobalt identifies controls and active states. Emerald belongs to WhatsApp, from the compact storefront actions to the full-width order button in the cart.
+The shop workspace uses the same typography, palette and controls. Tables, filters and active navigation support daily inventory and order work with a sparse layout.
 
-**Key Characteristics:**
+**Key characteristics**
 
-- Restrained light palette with warm image stages and white panels.
-- Geometric headings paired with monospaced hardware details and tabular prices.
-- Hairline dividers that connect catalog, trust, and detail surfaces.
-- Right-edge drawers with stationary headers and action rows around scrollable content.
+- Oversized, tightly tracked headings and compact supporting copy.
+- Cool gray image stages with crisp laptop silhouettes.
+- Electric-lime action pills and circular quick-add controls.
+- Flat panels and hairline dividers across the storefront and admin.
 
 ## Colors
 
 ### Primary
 
-- **Signal Cobalt** drives the principal browse action, links, selected categories, focus rings, and trust icons. **Blue Tint** backs low-emphasis utility surfaces and selected controls.
-
-### Secondary
-
-- **WhatsApp Emerald** fills direct-order and shop contact actions. **Green Tint** and **Emerald Ink** compose the softer treatment in the header and catalog.
+- **Electric Lime** marks primary actions, quick-add circles, the brand bolt and selected controls. Its deeper hover shade keeps the same black foreground.
+- **Pale Lime** groups trust and shop-verification content. The admin uses it for success feedback and the revenue tile.
+- **Deep Olive** provides the keyboard focus outline and text caret. **Error Red** identifies inline errors.
 
 ### Neutral
 
-- **Warm Alabaster** is the page canvas. **Studio White** carries cards, filters, navigation, and drawers. **Warm Paper** backs image stages.
-- **Deep Ink** carries headings, controls, and prices. **Technical Ink** carries explanatory copy and metadata.
-- **Hairline** divides cards and rows. **Control Line** adds definition to fields and outlined actions.
-- **Imported Paper and Ink** give imported condition badges a warm cast. **New Paper and Ink** set off the box-pack badge in blue.
-
-**The WhatsApp Color Rule.** Use emerald for WhatsApp actions. Keep browsing, selection, and keyboard focus cobalt.
+- **Pure White** is the page canvas, product-card surface and field fill. **Jet Black** anchors type and line icons, including icons on lime.
+- **Studio Gray** supports category tiles, product stages, the filter panel and admin table headings. **Muted Slate** gives supporting copy less emphasis.
+- **Hairline Gray** separates table rows and panel edges. Product cards use their own slightly stronger hairline. Fields use the darker control stroke.
 
 ## Typography
 
-Space Grotesk sets the wordmark and headings. Inter carries reading copy, buttons, navigation, and badges. JetBrains Mono carries hardware specifications, telemetry values, and prices.
+Use self-hosted Plus Jakarta Sans Variable and the sans-serif fallback throughout. Headings and product names sit at weight 800 with tight tracking. The hero uses the most compressed display style and switches to a smaller responsive scale on phones. Keep supporting paragraphs at a line height of 1.55, with tighter leading for product specs and hero copy.
 
-- **Display** scales with the hero using `clamp(40px, 5.05vw, 78px)`. At 670px and below, it uses `clamp(39px, 10.7vw, 65px)`, with a `10.5vw` override at 360px and below.
-- **Headline** uses `clamp(34px, 4vw, 53px)` for standard section headings. **Title** uses `clamp(19px, 1.8vw, 25px)` for catalog model names.
-- **Body** uses muted ink for supporting copy. Standard section descriptions can run to 70ch. The hero description is capped at 43ch.
-- **Technical** keeps catalog specifications compact. The **Price** role uses a bold, nonwrapping line with tabular numerals and tight tracking.
-
-**The Comparison Rule.** Keep model names in display type and repeat the same technical typography for comparable specs and PKR prices across the catalog.
+Product names lead the card body. Use bold tabular numerals for aligned PKR prices, totals, and admin figures. Field labels use weight 750. Buttons use weight 800 and sentence case.
 
 ## Layout
 
-The page uses a centered container capped at 1,280px. Side gutters are 56px at full width, 32px at 1,050px and below, and 16px at 670px and below. The desktop hero places editorial copy and actions beside a 16:9 featured image. A four-cell trust strip follows immediately. The catalog pairs a full-width filter panel with a three-column grid.
+The hero spans the viewport. Main storefront content uses fluid side gutters and a 1600px content cap. At wide widths the header is a single row and the trust strip, use-case tiles and product grids each use four columns. The compare banner sets copy on the left and overlapping laptop art on the right.
 
-At 850px and below, navigation switches to a disclosure, the catalog becomes two columns, the trust strip becomes a two-by-two grid, and search spans the filter grid. At 670px and below, the hero, ordering steps, shop proofs, and FAQ stack. At 510px and below, the catalog becomes a single column. Cart and specification drawers occupy the rightmost 540px or the full available width.
+At 1050px and below, the header tightens, WhatsApp becomes an icon action, and the catalog filters use three columns. At 720px and below, the header stacks into wordmark and actions, a full-width search field, and a visible navigation row. The trust strip becomes a two-by-two grid and the catalog, category tiles and filters also use two columns. The hero crops toward the laptop and adds a light gradient behind the left-aligned copy. The compare art shifts to the lower right. At 420px and below, the hero image anchors at the lower right under a vertical fade and the ordering steps stack into one column.
+
+Admin uses a 230px sticky sidebar beside a flexible main pane. At 720px and below, navigation becomes a wrapping top row, and the KPI blocks and editor fields shift from three columns to two. Admin and comparison tables scroll within their own regions.
 
 ## Elevation & Depth
 
-Cards and panels use tone, spacing, and 1px borders to establish hierarchy. The mobile disclosure menu uses a light shadow (`0 8px 24px #11121416`). Modal drawers use a stronger side shadow (`-12px 0 45px #11121429`) and a tinted backdrop (`#15223466`).
+Use surface color and hairlines for resting depth. Studio photography supplies the cast shadows for laptops. The compare banner adds a lime gradient and a diagonal light streak behind the devices.
 
-**The Flat Surface Rule.** Use hairlines at rest and reserve shadows for the navigation disclosure and active drawer.
+Modal surfaces use a directional shadow and a translucent jet-black backdrop. The right-side drawer enters in 240ms. Category and product photos use a restrained hover scale over 280ms. The reduced-motion preference turns off smooth scrolling and shortens transitions and animation.
 
 ## Shapes
 
-Panels have restrained 8px corners. Actions use 6px corners, fields and category controls use 5px, and condition badges use 4px. Photo stages clip imagery to the panel edge. The circular feature indicator and pill-shaped cart count are the roundest details.
+Use 16px corners for product cards and larger panels, 13px for category tiles and the trust strip, and 10px for photo stages. The compare banner uses 14px corners. Search and text buttons are pills, while quick-add and wishlist actions use circles. Form inputs use a slightly tighter 9px radius.
 
 ## Components
 
-### Buttons
+### Buttons and icon actions
 
-The 44px-minimum base button uses a 1px border and compact horizontal padding. The primary action is cobalt. The outline action uses a white surface and the stronger control border. Solid emerald marks a direct WhatsApp order or shop contact. The tinted WhatsApp variant fits dense rows.
+Use a lime pill for the primary action and a white pill with a hairline for secondary actions. Enabled lime actions deepen on hover, and secondary actions take on Studio Gray. Use a 2px Deep Olive keyboard outline. On the product card, anchor the lime quick-add circle at bottom right across from the price. Keep its plus icon black and provide an accessible name that identifies the laptop. Show a disabled quick-add with an explicit stock label when the laptop is unavailable.
 
-Hover changes surface, border, or text over 160ms. A cobalt outline provides keyboard focus (2px stroke, 4px offset). Reduced motion disables the button transition.
+### Product and category cards
 
-### Fields and chips
+A white product card frames a rounded, cool gray photo stage above the product name, short specs and price. The stage and title open the details. The wishlist heart sits at the upper right of the stage and fills on save, with lime behind it. A category tile centers its label below the image. Use the radial image mask to let the photo edges blend into the tile.
 
-Search and native selects use 43px-minimum outlined rows. The cobalt field focus outline sits 2px from the frame. Category buttons wrap and show selection with a blue tint. Condition filtering uses a neutral selected state. Product condition badges always include the written grade.
+Use the Volt hero and four use-case studio images for the lead storefront visuals. Product photos use cover cropping in their stages. The broader catalog can present supplied studio references or inventory images, and some supplied photos carry a warmer backdrop in the image itself. The compare banner reuses the gaming and creator photos. An SVG luminance matte softens the gaming photo's light backdrop into the gradient. An SVG clip path follows the mirrored creator laptop's outline to keep its silver deck visible.
 
-### Navigation
+### Search and fields
 
-The sticky white header combines the wordmark, section links, search, a live cart count, and WhatsApp. On smaller widths, a native disclosure contains the section links. At 670px and below, the WhatsApp header control becomes icon-only with an accessible name.
+The header search puts an icon and text input inside a cool gray pill. Catalog, checkout and admin fields use white fill, a darker border and explicit labels. Use the same visible focus treatment in the storefront and admin. The filter panel groups fields on a cool gray surface.
 
-### Product card and trust strip
+### Navigation and workspace
 
-The product card leads with a wide studio photo (1.64:1) and condition badge. Model and specifications follow, then a ruled price row with the full-specs link and a pair of purchase controls. The trust strip uses short title-and-detail pairs with cobalt outline icons and rules between cells.
+Pair the black wordmark with the lime bolt. Storefront text links underline on hover, and shopping icons use small lime count markers. In admin navigation, a lime rounded row and `aria-current="page"` identify the active section. Use cool gray table headers, compact rows and tabular numerals. Inventory switches pair a change in knob position with a lime selected track.
 
-### Drawers
+### Drawers and comparison
 
-Product details and cart use native modal dialogs. The drawer keeps the title and close control at the top and actions at the bottom. The central region scrolls independently. The shell slides in from the right over 280ms and opens immediately under reduced motion. Escape and the close control dismiss the drawer, with focus restored to the prior control when available.
+Product details, cart and wishlist open as white right-side panels up to 530px wide, with a bordered heading and a scrolling content area. When present, the action footer stays separate from the scroll area. Comparison uses a centered wide dialog with an independently scrolling table for side-by-side specs and price.
 
 ## Do's and Don'ts
 
-### Do
-
-- **Do** use the supplied studio photographs with warm staging and clear condition labels.
-- **Do** align comparable specs and prices in JetBrains Mono with tabular numerals.
-- **Do** preserve visible focus and put sticky or persistent actions outside scrolling drawer content.
-
-### Don't
-
-- **Don't** use purple or indigo gradients or a dark treatment for the storefront.
-- **Don't** apply emerald to generic filters or non-WhatsApp actions.
-- **Don't** add resting shadows to catalog cards or trust panels.
+- **Do** use electric lime for the brand mark, primary actions and selected controls, and pale lime for trust and success surfaces.
+- **Do** pair the bottom-right quick-add circle with a readable PKR price on every product card.
+- **Do** preserve the catalog's clear photo, name, specs and price hierarchy as grids collapse.
+- **Do** carry the storefront's white, black and lime palette into the admin workspace.
+- **Don't** introduce beige surfaces or blue accents into the interface palette.
+- **Don't** apply decorative shadows to resting cards or admin tables.
